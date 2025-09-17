@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Aich - AI & ML Portfolio</title>
+    <meta name="description" content="AI & ML Research Scholar specializing in medical image analysis, healthcare applications, and deep learning. B.Tech CSE (AI & ML) at UPES.">
+    <meta name="keywords" content="AI, Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Research, Portfolio">
+    <meta name="author" content="Sumit Aich">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Sumit Aich - AI & ML Portfolio">
+    <meta property="og:description" content="AI & ML Research Scholar specializing in medical image analysis and healthcare applications">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sumit945.github.io/sumit-aich-portfolio">
+    <meta property="og:image" content="https://i.ibb.co/zHf1DJgK/Whats-App-Image-2025-04-22-at-05-41-54-18f04e6e-removebg-preview-removebg-preview.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sumit Aich - AI & ML Portfolio">
+    <meta name="twitter:description" content="AI & ML Research Scholar specializing in medical image analysis and healthcare applications">
+    <meta name="twitter:image" content="https://i.ibb.co/zHf1DJgK/Whats-App-Image-2025-04-22-at-05-41-54-18f04e6e-removebg-preview-removebg-preview.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sumit Aich",
+        "jobTitle": "AI & ML Research Scholar",
+        "description": "AI & ML Research Scholar specializing in medical image analysis, healthcare applications, and deep learning",
+        "url": "https://sumit945.github.io/sumit-aich-portfolio",
+        "image": "https://i.ibb.co/zHf1DJgK/Whats-App-Image-2025-04-22-at-05-41-54-18f04e6e-removebg-preview-removebg-preview.jpg",
+        "email": "sumit9837aich@gmail.com",
+        "telephone": "+919457559668",
+        "sameAs": [
+            "https://www.linkedin.com/in/sumit-aich-127306274",
+            "https://github.com/sumit945"
+        ],
+        "alumniOf": {
+            "@type": "Organization",
+            "name": "University of Petroleum and Energy Studies"
+        },
+        "knowsAbout": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Computer Vision",
+            "Medical Image Analysis",
+            "Neural Networks",
+            "Python",
+            "TensorFlow",
+            "PyTorch"
+        ]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Enhanced AI Background with Moving Elements */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(0, 255, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 0, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(0, 255, 127, 0.15) 0%, transparent 50%);
+            background-size: 50% 50%, 60% 60%, 40% 40%;
+            animation: aiFloat 25s ease-in-out infinite;
+            z-index: -3;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><pattern id="ai-circuit" patternUnits="userSpaceOnUse" width="200" height="200"><g stroke="rgba(0,255,255,0.1)" stroke-width="0.5" fill="none"><path d="M0 100h20v-20h20v20h20v20h-20v20h-20v-20h-20z"/><path d="M60 60h80v80h-80z"/><circle cx="100" cy="100" r="5" fill="rgba(0,255,255,0.3)"/><circle cx="50" cy="50" r="3" fill="rgba(255,0,255,0.2)"/><circle cx="150" cy="150" r="3" fill="rgba(0,255,127,0.2)"/><path d="M0 0L200 200M200 0L0 200" stroke-width="0.2"/></g></pattern></defs><rect width="200" height="200" fill="url(%23ai-circuit)"/></svg>') repeat;
+            animation: aiCircuit 40s linear infinite;
+            z-index: -2;
+            opacity: 0.4;
+        }
+
+        /* Floating AI Elements */
+        .ai-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .ai-bot {
+            position: absolute;
+            font-size: 2rem;
+            color: rgba(0, 255, 255, 0.6);
+            animation: floatBot 15s ease-in-out infinite;
+        }
+
+        .ai-bot:nth-child(1) {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .ai-bot:nth-child(2) {
+            top: 70%;
+            right: 15%;
+            animation-delay: -5s;
+            color: rgba(255, 0, 255, 0.6);
+        }
+
+        .ai-bot:nth-child(3) {
+            bottom: 20%;
+            left: 20%;
+            animation-delay: -10s;
+            color: rgba(0, 255, 127, 0.6);
+        }
+
+        .neural-network {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            height: 200px;
+            opacity: 0.1;
+        }
+
+        .neural-node {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #00ffff;
+            border-radius: 50%;
+            animation: neuralPulse 3s ease-in-out infinite;
+        }
+
+        .neural-connection {
+            position: absolute;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #00ffff, transparent);
+            animation: dataFlow 2s ease-in-out infinite;
+        }
+
+        @keyframes aiFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            33% { transform: translateY(-30px) rotate(1deg); }
+            66% { transform: translateY(20px) rotate(-0.5deg); }
+        }
+
+        @keyframes aiCircuit {
+            0% { transform: translateX(0px) translateY(0px); }
+            100% { transform: translateX(-200px) translateY(-200px); }
+        }
+
+        @keyframes floatBot {
+            0%, 100% { transform: translateY(0px) scale(1) rotate(0deg); }
+            25% { transform: translateY(-20px) scale(1.1) rotate(5deg); }
+            50% { transform: translateY(10px) scale(0.9) rotate(-3deg); }
+            75% { transform: translateY(-15px) scale(1.05) rotate(2deg); }
+        }
+
+        @keyframes neuralPulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.5); opacity: 1; }
+        }
+
+        @keyframes dataFlow {
+            0% { opacity: 0; transform: scaleX(0); }
+            50% { opacity: 1; transform: scaleX(1); }
+            100% { opacity: 0; transform: scaleX(0); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(12, 12, 12, 0.95);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.5rem 1rem;
+        }
+
+        nav a:hover {
+            color: #00ffff;
+            transform: translateY(-2px);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #00ffff, #ff00ff);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after,
+        nav a.active::after {
+            width: 100%;
+        }
+
+        /* Header */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #00ffff, #ff00ff, #00ff7f);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px rgba(0, 255, 255, 0.6)); }
+            to { filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.9)); }
+        }
+
+        .hero-content h2 {
+            font-size: 1.8rem;
+            color: #cccccc;
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .hero-tech-animation {
+            margin: 2rem 0;
+            font-size: 1.2rem;
+            color: #00ffff;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #00ffff;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #00ffff, #ff00ff);
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            inset: -15px;
+            background: linear-gradient(45deg, #00ffff, #ff00ff, #00ff7f);
+            border-radius: 50%;
+            filter: blur(25px);
+            opacity: 0.8;
+            animation: imagePulse 3s ease-in-out infinite;
+        }
+
+        @keyframes imagePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .profile-image {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(0, 255, 255, 0.5);
+            position: relative;
+            z-index: 1;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+        }
+
+        .about-text {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-text::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.1), transparent);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-category::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(0, 255, 255, 0.05), rgba(255, 0, 255, 0.05));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .skill-category:hover::before {
+            opacity: 1;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0, 255, 255, 0.3);
+        }
+
+        .skill-category h3 {
+            color: #00ffff;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, rgba(0, 255, 255, 0.2), rgba(255, 0, 255, 0.2));
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(0, 255, 255, 0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-tag::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            transform: translate(-50%, -50%);
+        }
+
+        .skill-tag:hover::before {
+            width: 100%;
+            height: 100%;
+        }
+
+        .skill-tag:hover {
+            background: linear-gradient(135deg, rgba(0, 255, 255, 0.4), rgba(255, 0, 255, 0.4));
+            transform: scale(1.05);
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.15), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .project-card:hover::before {
+            left: 100%;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0, 255, 255, 0.25);
+        }
+
+        .project-card h3 {
+            color: #00ffff;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+        }
+
+        .project-card p {
+            color: #cccccc;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .accuracy-badge {
+            background: linear-gradient(135deg, #00ff7f, #00ffff);
+            color: #000;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-top: 1rem;
+            animation: badgePulse 2s ease-in-out infinite;
+        }
+
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: 0 0 5px rgba(0, 255, 127, 0.5); }
+            50% { box-shadow: 0 0 15px rgba(0, 255, 127, 0.8); }
+        }
+
+        /* Experience & Publications */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #00ffff, #ff00ff, #00ff7f);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            margin-left: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3rem;
+            top: 2rem;
+            width: 14px;
+            height: 14px;
+            background: #00ffff;
+            border-radius: 50%;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.8);
+            animation: timelinePulse 2s ease-in-out infinite;
+        }
+
+        @keyframes timelinePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .timeline-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
+        }
+
+        .timeline-item h3 {
+            color: #00ffff;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .timeline-item .date {
+            color: #ff00ff;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 255, 255, 0.2);
+        }
+
+        .contact-item i {
+            font-size: 2rem;
+            color: #00ffff;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item:hover a {
+            color: #00ffff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                gap: 1rem;
+                justify-content: center;
+            }
+            
+            .timeline {
+                padding-left: 1rem;
+            }
+            
+            .timeline-item {
+                margin-left: 1rem;
+            }
+
+            .ai-bot {
+                display: none;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Tech Animation */
+        .typing-animation {
+            border-right: 2px solid #00ffff;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50% { border-color: transparent; }
+            51%, 100% { border-color: #000606; }
+        }
+    </style>
+</head>
+<body>
+    <!-- AI Floating Elements -->
+    <div class="ai-elements">
+        <div class="ai-bot">🤖</div>
+        <div class="ai-bot">⚙️</div>
+        <div class="ai-bot">🧠</div>
+        
+        <div class="neural-network">
+            <div class="neural-node" style="top: 20%; left: 10%;"></div>
+            <div class="neural-node" style="top: 60%; left: 15%; animation-delay: 0.5s;"></div>
+            <div class="neural-node" style="top: 40%; left: 45%; animation-delay: 1s;"></div>
+            <div class="neural-node" style="top: 70%; right: 20%; animation-delay: 1.5s;"></div>
+            <div class="neural-node" style="top: 30%; right: 15%; animation-delay: 2s;"></div>
+            
+            <div class="neural-connection" style="top: 25%; left: 15%; width: 120px; transform: rotate(15deg);"></div>
+            <div class="neural-connection" style="top: 55%; left: 25%; width: 100px; transform: rotate(-20deg); animation-delay: 0.7s;"></div>
+            <div class="neural-connection" style="top: 45%; right: 25%; width: 80px; transform: rotate(30deg); animation-delay: 1.2s;"></div>
+        </div>
+    </div>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Sumit Aich</h1>
+                <h2>Artificial Intelligence & Machine Learning Researcher</h2>
+                <div class="hero-tech-animation">
+                    <span class="typing-animation" id="tech-text"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+    <div class="container">
+        <h2 class="section-title fade-in">About Me</h2>
+        <div class="about-content fade-in">
+            <div class="about-image">
+                <img src="https://i.ibb.co/zHf1DJgK/Whats-App-Image-2025-04-22-at-05-41-54-18f04e6e-removebg-preview-removebg-preview.jpg" 
+                     alt="Sumit Aich" 
+                     class="profile-image" 
+                     id="profile-img">
+            </div>
+            <div class="about-text">
+                <h3 style="color:#00ffff; margin-bottom: 1rem;">AI & ML Research Scholar</h3>
+                <p>I am a research scholar specializing in Artificial Intelligence and Machine Learning, with a particular focus on medical image analysis, healthcare applications, and real-world AI-driven problem-solving. Currently pursuing B.Tech in Computer Science Engineering with specialization in AI & ML at the University of Petroleum and Energy Studies.</p>
+                <p style="margin-top: 1rem;">My academic training and hands-on experience through research internships have enabled me to contribute to impactful projects in medical, agricultural, and technological domains. I have authored several papers published in international platforms such as IEEE, Springer, and ACM conferences.</p>
+                <p style="margin-top: 1rem;"><strong>Education:</strong> B.Tech CSE (AI & ML) (Hons) | UPES (2023-2027)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical Skills</h2>
+            <div class="skills-grid fade-in">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">LaTeX</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">CNN</span>
+                        <span class="skill-tag">LSTM</span>
+                        <span class="skill-tag">Transformers</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-robot"></i> AI & Robotics</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">Neural Networks</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Database & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <div class="projects-grid fade-in">
+                <div class="project-card">
+                    <h3>🧠 PARK-IT-NET</h3>
+                    <p>An Intelligent Multi-Modal Framework for Precise Parkinson's Disease Detection. Developed a multi-modal deep learning model integrating five medical modalities (audio, drawing, DATSCAN, MRI, ECG) with specialized neural sub-models.</p>
+                    <div class="accuracy-badge">91% Accuracy</div>
+                </div>
+                <div class="project-card">
+                    <h3>🎯 MILITARY AUDIO NET</h3>
+                    <p>Convolution-Based Transformer-Driven Multi-Modal Framework. Engineered EnhancedMilitaryAudioNetV2 that classifies seven critical military sounds and estimates source distance with precision.</p>
+                    <div class="accuracy-badge">90% Accuracy</div>
+                </div>
+                <div class="project-card">
+                    <h3>🫁 LungNet-TB</h3>
+                    <p>Developed LungNet-TB, a custom deep learning framework integrating chest X-rays, lung segmentation, and clinical metadata, delivering precise, efficient, and interpretable tuberculosis detection for scalable AI-assisted global health screening.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🧩 Autism Spectrum Disorder Analysis</h3>
+                    <p>Comparative study using advanced deep learning with model interpretability insights for continuous analysis of Autism Spectrum Disorder, providing enhanced diagnostic capabilities.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🍅 Tomato Disease Detection</h3>
+                    <p>Novel framework using YOLOv8 for accurate detection and classification of tomato diseases, contributing to smart agriculture solutions.</p>
+                </div>
+                <div class="project-card">
+                    <h3>📚 Vision Transformer-Based Dyslexia Screening</h3>
+                    <p>Advanced deep learning system with model interpretability for automated dyslexia screening, providing early detection and intervention capabilities.</p>
+                </div>
+                <div class="project-card">
+                    <h3>💬 Multi-Docs Chatbot</h3>
+                    <p>End-to-end framework using Llama2 for intelligent multi-document conversation, enabling advanced document retrieval and analysis capabilities.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🧠 Brain Tumor Detection</h3>
+                    <p>Developed using Convolutional Neural Networks and PyTorch for accurate brain tumor classification and detection in medical imaging.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title fade-in">Experience</h2>
+            <div class="timeline fade-in">
+                <div class="timeline-item">
+                    <h3>🔬 Research Scholar</h3>
+                    <div class="date">Jun - Aug 2024</div>
+                    <p><strong>UPES (Research Internship)</strong></p>
+                    <p>Collaborated with a team of 3 for diversifying research on machine learning. Authored various technical papers and presented them at international conferences by IEEE and Springer Nature.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🤝 Social Intern</h3>
+                    <div class="date">Jun - Jul 2024</div>
+                    <p><strong>Adarsh Sewa Sanstha</strong></p>
+                    <p>Primary focus on providing medical help to HIV/AIDS-infected migrants from less privileged backgrounds. The support extended to these people is holistic, spanning from early childhood to livelihood.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>📋 Head of Registration and Logistics</h3>
+                    <div class="date">Oct 2024 - Apr 2025</div>
+                    <p><strong>Institution of Engineering and Technology (IET)</strong></p>
+                    <p>Led registration and logistics operations for science and technology events, ensuring smooth coordination and efficient event management.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Microsoft Technical Community </h3>
+                    <div class="date">Sep 2023 - Present</div>
+                    <p><strong>Student Member</strong></p>
+                    <p>Represented at the university level, promoted student participation in Microsoft Technical Community discussions..</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🌍 Campus Ambassador</h3>
+                    <div class="date">Apr 2024 - Jun 2024</div>
+                    <p><strong>International MUN</strong></p>
+                    <p>Represented International MUN at the university level, promoted student participation in global policy discussions, and facilitated awareness of international relations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="publications">
+        <div class="container">
+            <h2 class="section-title fade-in">Publications</h2>
+            <div class="timeline fade-in">
+                <div class="timeline-item">
+                    <h3>📊 Comparative Study on Autism Spectrum Disorder</h3>
+                    <div class="date">July 2025</div>
+                    <p><strong>IJCSM'25</strong> - Using Advanced Deep Learning with Model Interpretability Insights for Continuous Analysis</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🍅 Novel Framework for Tomato Disease Detection</h3>
+                    <div class="date">Sep 2024</div>
+                    <p><strong>IEEE Conference</strong> - Innovative approach to agricultural disease detection using YOLOv8</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🦠 COVID-19 Prediction Kit Using Machine Learning</h3>
+                    <div class="date">2025</div>
+                    <p><strong>Springer Nature</strong> - Machine Learning for Disease Detection, Prediction, and Diagnosis</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>💬 End-to-End Multi-Docs Chatbot Framework</h3>
+                    <div class="date">Jun 2024</div>
+                    <p><strong>AICCONF '24</strong> - Advanced conversational AI framework using Llama2</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🧠 Brain Tumor Detection using CNNs</h3>
+                    <div class="date">2024</div>
+                    <p><strong>OPJU International Technology Conference (OTCON)</strong> - Medical imaging analysis using PyTorch</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🔬 Kidney Disease Prediction</h3>
+                    <div class="date">2025</div>
+                    <p><strong>Springer Nature Singapore</strong> - Healthcare predictive modeling using Machine Learning</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>🪼 Unveiling the Jellyfish</h3>
+                    <div class="date">2025</div>
+                    <p><strong>Springer Nature</strong> - Multi-Task ML Approach for Classification, Species Identification, and Color Pattern Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In Touch</h2>
+            <div class="contact-section fade-in">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:sumit9837aich@gmail.com">Write a Mail</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+919457559668">Make a call</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/sumit-aich-127306274" target="_blank">Connect with me</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/sumit945" target="_blank">View my code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Tech typing animation
+        const techTexts = [
+            'Building AI Solutions...',
+            'Deep Learning Research...',
+            'Medical Image Analysis...',
+            'Neural Network Development...',
+            'Computer Vision Projects...',
+            'Healthcare AI Systems...'
+        ];
+        
+        let currentTechIndex = 0;
+        let currentCharIndex = 0;
+        const techTextElement = document.getElementById('tech-text');
+
+        function typeText() {
+            const currentText = techTexts[currentTechIndex];
+            
+            if (currentCharIndex < currentText.length) {
+                techTextElement.textContent = currentText.substring(0, currentCharIndex + 1);
+                currentCharIndex++;
+                setTimeout(typeText, 100);
+            } else {
+                setTimeout(() => {
+                    currentCharIndex = 0;
+                    currentTechIndex = (currentTechIndex + 1) % techTexts.length;
+                    techTextElement.textContent = '';
+                    typeText();
+                }, 2000);
+            }
+        }
+
+        // Start typing animation after page load
+        setTimeout(typeText, 2000);
+
+        // Profile image placeholder - replace with actual image
+        document.getElementById('profile-img').onerror = function() {
+            this.style.display = 'none';
+            const placeholder = document.createElement('div');
+            placeholder.className = 'profile-placeholder';
+            placeholder.innerHTML = '<i class="fas fa-user"></i>';
+            placeholder.style.width = '250px';
+            placeholder.style.height = '250px';
+            placeholder.style.background = 'linear-gradient(135deg, #1a1a2e, #16213e)';
+            placeholder.style.borderRadius = '50%';
+            placeholder.style.display = 'flex';
+            placeholder.style.alignItems = 'center';
+            placeholder.style.justifyContent = 'center';
+            placeholder.style.fontSize = '6rem';
+            placeholder.style.color = '#00ffff';
+            placeholder.style.border = '3px solid rgba(0, 255, 255, 0.3)';
+            placeholder.style.position = 'relative';
+            placeholder.style.zIndex = '1';
+            this.parentNode.appendChild(placeholder);
+        };
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Active navigation highlight
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Enhanced skill tag interactions
+        document.querySelectorAll('.skill-tag').forEach(tag => {
+            tag.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1) rotate(2deg)';
+            });
+            
+            tag.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+
+        // Project card hover effects
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                const badge = this.querySelector('.accuracy-badge');
+                if (badge) {
+                    badge.style.animation = 'badgePulse 0.5s ease-in-out';
+                }
+            });
+        });
+
+        // Dynamic particle system for enhanced visuals
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.style.cssText = `
+                position: fixed;
+                width: 4px;
+                height: 4px;
+                background: rgba(0, 255, 255, 0.6);
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: -1;
+                left: ${Math.random() * window.innerWidth}px;
+                top: ${window.innerHeight}px;
+                animation: float-up 8s linear forwards;
+            `;
+            
+            document.body.appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 8000);
+        }
+
+        // Add particle animation keyframe
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes float-up {
+                to {
+                    transform: translateY(-${window.innerHeight + 100}px) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Create particles periodically
+        setInterval(createParticle, 2000);
+
+        // Enhanced loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transform = 'scale(0.9)';
+            document.body.style.transition = 'all 0.8s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+                document.body.style.transform = 'scale(1)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>

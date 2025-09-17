@@ -1,0 +1,34 @@
+{
+  "name": "sumit-aich-portfolio",
+  "version": "1.0.0",
+  "description": "AI & ML Portfolio Website for Sumit Aich",
+  "main": "Main.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "machine-learning",
+    "deep-learning",
+    "computer-vision",
+    "research",
+    "website",
+    "responsive"
+  ],
+  "author": "Sumit Aich",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sumit945/sumit-aich-portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sumit945/sumit-aich-portfolio/issues"
+  },
+  "homepage": "https://sumit945.github.io/sumit-aich-portfolio",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
